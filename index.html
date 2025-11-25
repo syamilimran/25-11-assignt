@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Streamers</title>
+	<style type="text/css">
+		
+	@import url('https://fonts.googleapis.com/css2?family=Stack+Sans+Text:wght@200..700&display=swap');
+		* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Stack Sans Text', sans-serif;
+        }
+		html {
+			font-family: "Noto Serif KR", serif;
+  			font-weight: 500;
+  			font-size: 16px;
+  			line-height: 1.6;
+  			word-break: keep-all;
+		}
+		section{ 
+			width:100%;
+			height: 100vh;
+			min-height: 100vh;
+			overflow: hidden;
+			position: relative;
+			
+		 }
+
+
+				
+        .header-group {
+		    position: absolute;
+		    top: 0;
+		    left: 50%;
+		    transform: translateX(-50%);
+		    min-width: 1920px;
+		    min-height: 1080px;
+		    height: 1080px;
+		}
+
+
+
+
+		.layer {
+		    position: absolute;
+		    top: 0;
+		    left: 0;
+		    width: 100%;    
+		    height: auto;
+		}
+
+		.base {
+		    position: relative; 
+		    z-index: 1;
+		}
+		.base2 {
+    		width: 100%;
+    		display: block;
+   			position: relative; 
+    		z-index: 1;
+		}
+
+		.mid { z-index: 2; }
+		.top { z-index: 3; }
+		.bigtext {
+           position: absolute;
+           top: 18%;
+           left: 50%;
+           transform: translateX(-50%);
+           font-size: 237px;       
+           color: #FFE241;
+           font-weight: 900;
+           z-index: 2;
+           white-space: nowrap;
+           text-align: center;
+           text-shadow: 0 0 10px #000,
+                0 0 20px #000,
+                0 0 30px #000;
+        }
+
+        .smalltext {
+           position: absolute;
+           top: 12%;
+           left: 60%;           
+           font-size: 56px;
+           color: white;
+           font-weight: 900;
+           z-index: 2;
+           text-align: right;
+           text-shadow: 0 0 10px #000,
+                0 0 20px #000,
+                0 0 30px #000;
+        }
+        .smalltext2 {
+           position: absolute;
+           top: 72%;
+           left: 13%;           
+           font-size: 24px;
+           color: white;
+           font-weight: 900;
+           z-index: 6;
+           text-align: left;
+           text-shadow: 0 0 10px #000,
+                0 0 20px #000,
+                0 0 30px #000;
+        }
+        .bigtext2 {
+           position: absolute;
+           top: 3%;
+           left: 64%;
+           transform: translateX(-50%);
+           font-size: 244px;       
+           color: #FFE241;
+           font-weight: 900;
+           z-index: 2;
+           white-space: nowrap;
+           text-align: center;
+           text-shadow: 0 0 10px #000,
+                0 0 20px #000,
+                0 0 30px #000;
+        }
+
+        .smalltext3 {
+           position: absolute;
+           top: 3%;
+           left: 15%;           
+           font-size: 56px;
+           color: white;
+           font-weight: 900;
+           z-index: 2;
+           text-align: left;
+           text-shadow: 0 0 10px #000,
+                0 0 20px #000,
+                0 0 30px #000;
+        }
+        .part2{background-image: linear-gradient(360deg,rgba(57, 122, 36, 1) 0%, rgba(34, 72, 21, 1) 15%, rgba(5, 10, 3, 1) 67%, rgba(0, 0, 0, 1) 100%);
+    		display: block;
+    		position: relative;
+		    justify-content: center;
+		    align-items: center;
+		    text-align: center;
+		    height: 1600px;
+		    min-height: 1600px;
+		    max-height: 1600px;
+		    width: 100%;
+		  }
+		  .twitchchat {
+           position: absolute;
+           top: 18%;
+           left: 21%;           
+           z-index: 6;
+           width: 21%;
+        }
+        .kicks {
+           position: absolute;
+           top: 77%;
+           left: 56%;           
+           z-index: 6;
+           width: 40%;
+        }
+        .twitch {
+           position: absolute;
+           top: -12%;
+           left: 71%;           
+           z-index: 6;
+           width: 34%;
+        }
+        .youtube {
+           position: absolute;
+           top: 16%;
+           left: -4%;           
+           z-index: 6;
+           width: 34%;
+           transform: rotate(270deg);
+        }
+        .text1section2 {
+           position: absolute;
+           top: 5%;
+           left: 19%;           
+           font-size: 24px;
+           color: white;
+           font-weight: 900;
+           z-index: 7;
+           text-align: center;
+           text-shadow: 0 0 10px #000,
+                0 0 20px #000,
+                0 0 30px #000;
+        }
+        .text2section2 {
+           position: absolute;
+           top: 26%;
+           left: 46%;           
+           font-size: 24px;
+           color: white;
+           font-weight: 900;
+           z-index: 7;
+           text-align: left;
+           text-shadow: 0 0 10px #000,
+                0 0 20px #000,
+                0 0 30px #000;
+        }
+        .text3section2 {
+           position: absolute;
+           top: 45%;
+           left: 46%;           
+           font-size: 24px;
+           color: white;
+           font-weight: 900;
+           z-index: 7;
+           text-align: left;
+           text-shadow: 0 0 10px #000,
+                0 0 20px #000,
+                0 0 30px #000;
+        }
+        .youtubevid {
+           position: absolute;
+           top: 31%;
+           left: 48%;           
+           z-index: 6;
+           width: 30%;
+        }
+        .text1section3 {
+           position: absolute;
+           top: 13%;
+           left: 32%;           
+           font-size: 24px;
+           color: white;
+           font-weight: 900;
+           z-index: 7;
+           text-align: left;
+           text-shadow: 0 0 10px #000,
+                0 0 20px #000,
+                0 0 30px #000;
+            background: purple;
+        }
+        .text2section3 {
+           position: absolute;
+           top: 67%;
+           left: 48%;           
+           font-size: 24px;
+           color: white;
+           font-weight: 900;
+           z-index: 7;
+           text-align: left;
+           text-shadow: 0 0 10px #000,
+                0 0 20px #000,
+                0 0 30px #000;
+            background: purple;
+        }
+        .oldpew {
+           position: absolute;
+           top: 20%;
+           left: 15%;           
+           z-index: 6;
+           width: 25%;
+           border-radius: 15%;
+        }
+         .oldspeed {
+           position: absolute;
+           top: 56%;
+           left: 15%;           
+           z-index: 6;
+           width: 25%;
+           border-radius: 15%;
+        }
+        .zeroview {
+           position: absolute;
+           top: 75%;
+           left: 34%;           
+           z-index: 6;
+           width: 10%;
+           border-radius: 15%;
+        }
+        .text1section4 {
+           position: absolute;
+           top: 39%;
+           left: 48%;           
+           font-size: 24px;
+           color: white;
+           font-weight: 900;
+           z-index: 7;
+           text-align: left;
+           text-shadow: 0 0 10px #000,
+                0 0 20px #000,
+                0 0 30px #000;
+			background: rgba(0, 0, 0, 0.6);
+		    padding: 20px 30px;
+		    border-radius: 12px;
+		    color: white;
+        }
+      .section1 {
+    		height: 1280px; 
+		}
+		.section1 .layer .base {
+    		height: 100%; 
+		}
+		.section2 {
+    		height: 1080px; 
+		}
+		.section2 .layer2 .base2 {
+    		height: 100%; 
+		}
+		.section3 {
+    		height: 1080px; 
+		}
+		.section3 .layer3 .base3 {
+    		height: 100%; 
+		}
+		.section4 {
+    		height: 1080px; 
+		}
+		.section4 .layer4 .base4 {
+    		height: 100%; 
+		}
+		.section5 {
+    		height: 1600px; 
+		}
+		.section5 .layer5 .base5 {
+    		height: 100%; 
+		}
+
+
+	
+	</style>
+</head>
+<body>
+	<section class="section1">
+		<div class="header-group">
+			<h2 class="smalltext">Why Streamers Are <br> as Famous as</h2>
+        	<h1 class="bigtext">CELEBRITIES</h1>
+        	<h2 class="smalltext2">취미로 시작된 일이 어떻게 백만 달러 규모의 스포트라이트가 되었을까.</h2>
+			<img src="headerpart1.png" class="layer base">
+			<img src="headerpart2.png" class="layer mid">
+			<img src="headerpart3.png" class="layer top">
+		</div>
+	</section>
+	<section class="section2">
+		<div class="header-group">
+			<img src="gradienthijau.png" class="layer2 base2">
+			<img src="twitchchat.png" class="twitchchat">
+			<img src="Kicks.png" class="kicks">
+			<img src="twitch.gif" class="twitch">
+			<img src="youtube.gif" class="youtube">
+			<h2 class="text1section2">수백만 명의 사람들이 보고 있다… 하지만 영화가 아니다. 그들은 다른 사람이 게임을 하는 모습을 보고 있다.</h2>
+			<h2 class="text2section2">매초마다 수백만 명의 시청자들이 Twitch, YouTube, Kick으로 <br> 몰린다.직접 플레이하기 위해서가 아니라, 누군가가 플레이하는 <br> 걸 보기 위해서다.</h2>
+			<h2 class="text3section2">한때는 개인적인 취미에 불과했던 일이, 이제는 <br>세상에서 가장 큰 엔터테인먼트 중 하나가 <br> 되었다. 이제 스트리밍은 단순한 게임이 아니다. <br> 하나의 ‘쇼’이고, 스트리머는 그 무대의 <br> 주인공이다.</h2>			
+		</div>
+	</section>
+	<section class="section3">
+		<div class="header-group">
+			<img src="ishowspeedbg2dark.png" class="layer base">
+			<img src="ishowspeedtrans4.png" class="layer top">
+			<iframe width="560" height="315"
+			    src="https://www.youtube.com/embed/WwznEZA2pR4"
+			    title="YouTube video player"
+			    frameborder="0"
+			    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+			    referrerpolicy="strict-origin-when-cross-origin"
+			    allowfullscreen
+			    class="youtubevid">
+			</iframe>
+			<h2 class="text1section3">이제 스트리머는 모니터 속에만 머물지 않는다. 그들은 거리에서 따라다니는 <br> 팬들, 함성을 지르는 군중과 함께한다. 이제 그들은 진짜 셀럽이다.</h2>
+			<h2 class="text2section3">Ishowspeed가 거리로 나오면, 수백 명이 몰려든다. <br> Kai Cenat이 야외 방송을 켜면, 즉시 인파가 형성된다.<br> 이제 팬들은 단순히 ‘시청자’가 아니다. 그들은 함께 ‘따라간다’.<br> 이제 이 크리에이터들은 현실에서도 하나의 이벤트가 되었다.<br> 무대나 대본 없이도 유명해질 수 있음을 보여주는 존재들이다.</h2>
+		</div>
+	</section>
+	<section class="section4">
+		<div class="header-group">
+			<img src="oldsetup.png" class="layer4 base4">
+			<img src="pewdsgif1.gif" class="oldpew">
+			<img src="ishowspeedgif1.gif" class="oldspeed">
+			<img src="zeroviews.jpg" class="zeroview">
+			<h2 class="smalltext3">SIMPLE SETUP AND A</h2>
+        	<h1 class="bigtext2">DREAM</h1>
+        	<h2 class="text1section4">모든 것은 단순한 세팅에서 시작됐다 — 마이크, 웹캠, 그리고 <br> 한 사람의 꿈. <br><br> 2010년대 초반, 몇몇 게이머들은 침실에서 방송을 시작했다.<br> 후원도, 화려한 조명도 없었다. 단지 게임을 하고, 낯선 <br> 사람들과 대화를 나누는 시간이었다. 그 당시, 누군가가 <br> 게임하는 걸 ‘보는 것’은 낯선 일이었다. <br><br> 하지만 사람들을 계속 붙잡은 건 게임이 아니라, <br> 화면 뒤의 사람이었다.</h2>
+		</div>
+	</section>
+	<section class="section5">
+		<div class="header-group">
+		<img src="purplegradient.png" class="layer5 base5">
+		</div>
+	</section>
+
+</body>
+</html>
